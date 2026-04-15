@@ -1,0 +1,100 @@
+
+
+.main-img {
+    background-image: url("/img/ld2.jpg");
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }.color{
+    background-color:rgba(23, 96, 183, 0.9);
+    height: 100vh;
+}
+.accordion-button:focus {
+  box-shadow: none; 
+  outline: none; 
+  border-color: transparent; 
+  background-color: transparent;
+}
+.accordion-button:not(.collapsed) {
+  color: #007bff; 
+}
+
+
+
+  .box-1{
+    background-color: white;
+    border-radius: 10cap;
+    margin-top: -100px;
+  }
+
+  .part-3{
+    margin-top: 30px;
+  }
+  .box-1 {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+  }
+  .shadow-sm {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  .rounded-circle {
+    width: 50px;
+    height: 50px;
+  }
+  .profile-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: none;
+    background-color: white;
+}
+.ho {
+  height: 550px;
+  background-color:rgb(23, 96, 183);
+}
+
+.bold {
+  background-color: #f7f7f7; 
+  margin-top: 5cap;
+  border: none; 
+  /* width: 50cap; */
+  height: 50cap;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+.badge-custom {
+  position: absolute;
+  top: 10px;
+  left: 1px;
+  padding: 5px 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.badge-free {
+  background-color: #28a745; 
+  color: #fff;
+}
+.badge-price {
+  background-color: #28a745; 
+  color: #fff;
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+.box-1 {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.box-1 h1 {
+  font-size: 50px;
+}
+
+@media only screen and (max-width: 320px) {
+   .main {
+       margin-top: 56px;
+   }
+}
